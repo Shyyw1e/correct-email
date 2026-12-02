@@ -1,0 +1,5 @@
+Контакты организаторов:
+Анна: anna@example.org
+Поддержка: support+events@tickets.example.com.
+Повтор: anna@example.org
+Ошибки: wrong..name@example.org, user@-example.org, user@example, user@@example.org.
